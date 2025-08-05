@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E commerce Website</title>
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <Section id="header">
+        <a href="#"><img src="img/logo.png" alt="E-commerce Logo"></a>
+        <div>
+            <ul id="navbar">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li id="lg-bag"><a href="cart.html" class="active"><i class="fa-solid fa-cart-shopping"></i></a></li>
+                <a href="#" id="close"><i class="far fa-times-circle"></i></a>
+            </ul>
+        </div>
+        <div id="mobile">
+            <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+             <i id="bar" class="fas fa-outdent"></i>
+        </div>
+    </Section>
+    <section id="shop-header" class="about-header">
+        <h2>#cart</h2>
+        <p>Add your coupon code and <span>apply it to get discounts</span></p>
+    </section>
+
+    <section id="cart" class="section-p1">
+        <table width="100%">
+            <thead>
+                <tr>
+                    <td><strong>Remove</strong></td>
+                    <td><strong>Image</strong></td>
+                    <td><strong>Products</strong></td>
+                    <td><strong>Price</strong></td>
+                    <td><strong>Quantity</strong></td>
+                    <td><strong>SubTotal</strong></td>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><i class="far fa-times-circle"></i></td>
+                    <td><img src="img/products/f1.jpg" alt="Product 1"></td>
+                    <td>Astorunt cartoon T-shirt</td>
+                    <td>$10.00</td>
+                    <td>
+                        <input type="number" value="1">
+                    </td>
+                    <td>$10.00</td>
+                </tr>
+            </tbody>
+            <tbody>
+                <tr>
+                    <td><i class="far fa-times-circle"></i></td>
+                    <td><img src="img/products/f2.jpg" alt="Product 1"></td>
+                    <td>Astorunt cartoon T-shirt</td>
+                    <td>$10.00</td>
+                    <td>
+                        <input type="number" value="1">
+                    </td>
+                    <td>$10.00</td>
+                </tr>
+            </tbody>
+            <tbody>
+                <tr>
+                    <td><i class="far fa-times-circle"></i></td>
+                    <td><img src="img/products/f3.jpg" alt="Product 1"></td>
+                    <td>Astorunt cartoon T-shirt</td>
+                    <td>$10.00</td>
+                    <td>
+                        <input type="number" value="1">
+                    </td>
+                    <td>$10.00</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="coupan" class="section-p1">
+        <div class="coupan-box">
+            <h3>Apply Coupon</h3>
+            <p>Enter your coupon code if you have one.</p>
+            <input type="text" placeholder="Enter your coupon code">
+            <button class="normal">Apply</button>
+        </div>
+        <div class="cart-total">
+            <h2>Cart Summary</h2>
+            <table>
+                <tr>
+                    <td>Subtotal</td>
+                    <td>$30.00</td>
+                </tr>
+                <tr>
+                    <td>Shipping</td>
+                    <td>$5.00</td>
+                </tr>
+                <tr class="total">
+                    <td>Total</td>
+                    <td>$35.00</td>
+                </tr>
+            </table>
+            <button class="normal">Proceed to Checkout</button>
+        </div>
+    </section>
+      <section id="newsletter">
+        <div class="newstext">
+            <h4>Sign Up for Our Newsletter</h4>
+            <p>Get the latest <span>new updates and offers.</span></p>
+        </div>
+        <div class="form">
+            <input type="text" placeholder="Enter your email">
+            <button class="normal">Sign Up</button>
+        </div>
+    </section>
+  <footer class="section-p1">
+        <div class="col">
+            <img  class="logo" src="img/logo.png" alt="E-commerce Logo">
+            <h4>Contact Us</h4>
+            <p><strong>Address:</strong> 123 Street, City, Country</p>
+            <p><strong>Phone:</strong> +123 456 7890</p>
+            <p><strong>Email:</strong> info@example.com</p>
+            <h4 class="follow">Follow Us</h4>
+            <div class="icon">      
+                <i class="fab fa-facebook-f"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-linkedin-in"></i>
+        </div>
+        </div>
+    <div class="col">
+        <h4>About</h4>
+        <ul>
+            <li><a href="#">About us</a></li>
+            <li><a href="#">Delivery Information</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Contact us</a></li>
+        </ul>
+    </div>
+    <div class="col">
+        <h4>Useful Links</h4>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        </div>
+        <div class="install col">
+            <h4>Install App</h4>
+            <p>From App Store or Google Play</p>
+            <div class="row">
+                <img  src="img/pay/app.jpg" alt="App Store">
+                <img  src="img/pay/play.jpg" alt="Google Play">
+            </div>
+            <p>Secure Payment Gateway</p>
+            <img src="img/pay/pay.png" alt="Payment Methods">
+        </div>
+</footer>
+    <div class="copy-right">
+        <p>&copy; 2025 E-commerce Website. All rights reserved.</p>
+        <p>Designed by Your Name</p>
+    </div>
+  
+
+</body>
+<script src="script.js">
+</script>
+</html>
